@@ -1,3 +1,7 @@
+/*
+ * 【蓝桥杯冲刺复现】
+ * 知识点: BFS 最短路模板 | 复现目标: BFS 队列写法 + 方向数组 + vis 判重
+ */
 #include<bits/stdc++.h>
 using namespace std;
 #define fast_io ios::sync_with_stdio(false);cin.tie(nullptr);cout.tie(nullptr);

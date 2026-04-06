@@ -1,3 +1,7 @@
+/*
+ * 【蓝桥杯冲刺复现】
+ * 知识点: 三维差分 + 二分
+ */
 #include <bits/stdc++.h>
 using namespace std;
 #define fast_io ios::sync_with_stdio(false); cin.tie(nullptr); cout.tie(nullptr);

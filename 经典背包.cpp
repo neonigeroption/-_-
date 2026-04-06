@@ -1,3 +1,7 @@
+/*
+ * 【蓝桥杯冲刺复现】
+ * 知识点: 0-1 背包模板 | 复现目标: 闭眼写出 0-1 背包状态转移
+ */
 #include <bits/stdc++.h>
 using namespace std;
 

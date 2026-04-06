@@ -1,3 +1,7 @@
+/*
+ * 【蓝桥杯冲刺复现】
+ * 知识点: 快速幂模板 | 复现目标: 快速幂位运算写法
+ */
 #include <bits/stdc++.h>
 using namespace std;
 

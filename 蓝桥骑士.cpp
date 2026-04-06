@@ -1,3 +1,7 @@
+/*
+ * 【蓝桥杯冲刺复现】
+ * 知识点: LIS 贪心+二分 O(n log n) | 复现目标: LIS 的贪心数组维护 + lower_bound 替换逻辑
+ */
 #include <bits/stdc++.h>
 using namespace std;
 

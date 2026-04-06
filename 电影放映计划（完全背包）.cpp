@@ -1,3 +1,7 @@
+/*
+ * 【蓝桥杯冲刺复现】
+ * 知识点: 完全背包 + 冷却时间 | 复现目标: 完全背包正向遍历
+ */
 #include <bits/stdc++.h>
 using namespace std;
 

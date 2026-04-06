@@ -1,3 +1,7 @@
+/*
+ * 【蓝桥杯冲刺复现】
+ * 知识点: 多源 BFS | 复现目标: 多源 BFS 初始化所有源点入队
+ */
 #include<bits/stdc++.h>
 using namespace std;
 #define fast_io ios::sync_with_stdio(false),cin.tie(0),cout.tie(0);

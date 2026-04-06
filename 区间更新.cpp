@@ -1,3 +1,7 @@
+/*
+ * 【蓝桥杯冲刺复现】
+ * 知识点: 一维差分模板 | 复现目标: 差分建表→区间加→前缀还原一气呵成
+ */
 #include <bits/stdc++.h>
 using namespace std;
 

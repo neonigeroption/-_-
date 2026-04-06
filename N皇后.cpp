@@ -1,3 +1,7 @@
+/*
+ * 【蓝桥杯冲刺复现】
+ * 知识点: DFS 回溯模板 | 复现目标: 回溯剪枝写法烂熟于心
+ */
 #include <bits/stdc++.h>
 using namespace std;
 #define fast_io ios::sync_with_stdio(false); cin.tie(nullptr); cout.tie(nullptr);

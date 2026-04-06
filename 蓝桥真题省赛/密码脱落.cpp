@@ -1,3 +1,7 @@
+/*
+ * 【蓝桥杯冲刺复现】
+ * 知识点: 区间 DP | 复现目标: 区间 DP 枚举长度→枚举起点的套路
+ */
 #include <bits/stdc++.h>
 using namespace std;
 

@@ -1,3 +1,7 @@
+/*
+ * 【蓝桥杯冲刺复现】
+ * 知识点: 并查集 | 复现目标: 并查集 find/merge + 路径压缩
+ */
 #include <bits/stdc++.h>
 using namespace std;
 

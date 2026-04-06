@@ -1,3 +1,7 @@
+/*
+ * 【蓝桥杯冲刺复现】
+ * 知识点: 按位贡献
+ */
 #include <bits/stdc++.h>
 using namespace std;
 

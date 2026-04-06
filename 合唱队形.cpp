@@ -1,3 +1,7 @@
+/*
+ * 【蓝桥杯冲刺复现】
+ * 知识点: 双向 LIS
+ */
 #include <bits/stdc++.h>
 using namespace std;
 

@@ -1,3 +1,7 @@
+/*
+ * 【蓝桥杯冲刺复现】
+ * 知识点: 状态压缩 DP | 复现目标: bitmask 状态设计 + 转移
+ */
 #include <bits/stdc++.h>
 using namespace std;
 

@@ -1,3 +1,7 @@
+/*
+ * 【蓝桥杯冲刺复现】
+ * 知识点: 矩阵快速幂
+ */
 #include <bits/stdc++.h>
 using namespace std;
 

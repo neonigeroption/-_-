@@ -1,3 +1,7 @@
+/*
+ * 【蓝桥杯冲刺复现】
+ * 知识点: 二维前缀和模板 | 复现目标: 二维前缀和建表/查询公式
+ */
 #include<bits/stdc++.h>
 using namespace std;
 #define fast_io ios::sync_with_stdio(false);cin.tie(0);cout.tie(0);

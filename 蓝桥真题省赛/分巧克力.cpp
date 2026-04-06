@@ -1,3 +1,7 @@
+/*
+ * 【蓝桥杯冲刺复现】
+ * 知识点: 二分答案 | 复现目标: 二分答案 check 函数设计
+ */
 #include <bits/stdc++.h>
 using namespace std;
 

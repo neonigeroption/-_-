@@ -1,3 +1,7 @@
+/*
+ * 【蓝桥杯冲刺复现】
+ * 知识点: 树的直径 DFS | 复现目标: 树的直径 = DFS 维护最长+次长路径
+ */
 #include <bits/stdc++.h>
 using namespace std;
 
