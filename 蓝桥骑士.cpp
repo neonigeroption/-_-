@@ -1,6 +1,10 @@
 /*
  * 【蓝桥杯冲刺复现】
- * 知识点: LIS 贪心+二分 O(n log n) | 复现目标: LIS 的贪心数组维护 + lower_bound 替换逻辑
+ * >>> 题目大意：
+ * （类似导弹拦截）在O(N log N)的时间复杂度内求序列的最长严格单调递增子序列的长度。
+ * 
+ * >>> 知识点: LIS 贪心+二分 O(n log n) | 复现目标: LIS 的贪心数组维护 + lower_bound 替换逻辑
+ * （提示：复现前可以把这行注释以下的真实代码隐藏或删除！）
  */
 #include <bits/stdc++.h>
 using namespace std;
